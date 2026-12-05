@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forma | Everyday Essentials</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <a href="#" class="logo">forma<span>.</span></a>
+    <nav>
+      <a href="#shop">Shop</a>
+      <a href="#cart-section">Your Cart</a>
+    </nav>
+    <a href="#cart-section" class="cart-link">
+      Cart <span id="cartCount">0</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">THE EVERYDAY COLLECTION</span>
+        <h1>Good things.<br><span>Better living.</span></h1>
+        <p>Thoughtfully selected essentials to make your everyday a little better.</p>
+        <a href="#shop" class="hero-button">Explore collection <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-circle"></div>
+        <div class="art-card">
+          <span>✦</span>
+          <strong>LIVE<br>SIMPLY.</strong>
+          <small>LESS, BUT BETTER.</small>
+        </div>
+        <div class="art-spark">✳</div>
+      </div>
+    </section>
+
+    <section id="shop" class="shop-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">CURATED FOR YOU</span>
+          <h2>Shop the collection</h2>
+        </div>
+        <p>Simple finds. Everyday favourites.</p>
+      </div>
+
+      <div class="category-row">
+        <span>ALL PRODUCTS</span>
+        <span>8 ITEMS</span>
+      </div>
+
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+
+    <section id="cart-section" class="cart-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">YOUR SELECTION</span>
+          <h2>Shopping cart</h2>
+        </div>
+        <span class="cart-note">Your items are saved automatically</span>
+      </div>
+
+      <div class="cart-layout">
+        <div class="cart-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>PRODUCT</th>
+                <th>PRICE</th>
+                <th>QUANTITY</th>
+                <th>TOTAL</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="cartItems"></tbody>
+          </table>
+          <div id="emptyCart" class="empty-cart">
+            <div>🛍️</div>
+            <h3>Your cart is waiting</h3>
+            <p>Add something you love from our collection.</p>
+            <a href="#shop">Continue shopping →</a>
+          </div>
+        </div>
+
+        <aside class="summary-card">
+          <span class="eyebrow">ORDER SUMMARY</span>
+          <h3>Order details</h3>
+          <div class="summary-line">
+            <span>Subtotal</span>
+            <strong id="subtotal">₹0</strong>
+          </div>
+          <div class="summary-line">
+            <span>Delivery</span>
+            <strong id="delivery">₹0</strong>
+          </div>
+          <p id="deliveryMessage" class="delivery-message">
+            Add products to calculate delivery.
+          </p>
+          <div class="summary-total">
+            <span>Total</span>
+            <strong id="grandTotal">₹0</strong>
+          </div>
+          <button id="checkoutBtn" class="checkout-btn" disabled>
+            Review order <span>→</span>
+          </button>
+          <p class="demo-note">Secure checkout preview · Demo only</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#" class="logo">forma<span>.</span></a>
+    <p>Designed for better everyday living.</p>
+    <span>© 2026 Forma Store</span>
+  </footer>
+
+  <dialog id="checkoutDialog" class="checkout-dialog">
+    <div class="dialog-top">
+      <span class="eyebrow">CHECKOUT PREVIEW</span>
+      <button id="closeDialog" class="close-btn" aria-label="Close dialog">×</button>
+    </div>
+    <div class="success-icon">✓</div>
+    <h2>Your order looks good!</h2>
+    <p class="dialog-description">
+      This is a demonstration checkout. No payment will be collected.
+    </p>
+    <div id="orderPreview" class="order-preview"></div>
+    <div class="dialog-total">
+      <span>Order total</span>
+      <strong id="dialogTotal">₹0</strong>
+    </div>
+    <button id="finishBtn" class="checkout-btn">Done</button>
+    <p class="demo-note">Practice project · No real transaction</p>
+  </dialog>
+</body>
+</html>
